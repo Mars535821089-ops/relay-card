@@ -1,3 +1,6 @@
+> ⭐ 如果这个项目对你有帮助，欢迎点个 Star 支持一下！制作与维护不易，也欢迎通过赞助支持项目持续更新。
+> ⭐ If this project helps you, a Star is appreciated. Ongoing development and maintenance take time, and sponsorship is welcome.
+
 # Relay Card — AI 上下文接力框架
 
 [![CI](https://github.com/Mars535821089-ops/Relay-Card/actions/workflows/ci.yml/badge.svg)](https://github.com/Mars535821089-ops/Relay-Card/actions/workflows/ci.yml)
